@@ -40,18 +40,6 @@ const Contact = () => {
                 <div className="max-w-3xl mx-auto w-full bg-gray-800 p-8 sm:p-12 rounded-xl shadow-2xl">      
                     <dl className="space-y-10">
                         
-                        {/* Phone */}
-                        <div className="flex items-start">
-                            <svg className="flex-shrink-0 h-8 w-8 text-teal-500 mr-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                            </svg>
-                            <div>
-                                <dt className="text-xl font-semibold text-white">Call Me</dt>
-                                <dd className="mt-1 text-lg text-gray-300 hover:text-teal-400 transition duration-150">
-                                    <a href="tel:+63 923 400 9645" className="underline-offset-4 hover:underline">+63 923 400 9645</a>
-                                </dd>
-                            </div>
-                        </div>
 
                         {/* Email */}
                         <div className="flex items-start">
